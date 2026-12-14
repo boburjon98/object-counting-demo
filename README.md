@@ -1,8 +1,14 @@
 # object-counting-demo
 
-Counts objects from a live COCO-SSD stream. Optional class filter.
+Count objects from a live **COCO-SSD** stream with an optional class filter.
 
 ![preview](preview.png)
+
+## Features
+
+- Live count HUD
+- Filter: person / bottle / cup / phone / book / chair
+- MIT · GitHub Pages workflow
 
 ```bash
 python -m http.server 5173
