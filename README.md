@@ -1,4 +1,6 @@
-# object-counting-demo
+﻿# object-counting-demo
+
+**[Live demo](https://boburjon98.github.io/object-counting-demo/)** · Count objects from camera
 
 Count objects from a live **COCO-SSD** stream with an optional class filter.
 
