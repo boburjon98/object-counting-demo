@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>object-counting-demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>object counting</h1>
+    <p class="hint">Counts detected COCO classes in the live camera feed.</p>
+    <div class="stage">
+      <video id="video" autoplay muted playsinline></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <div class="bar">
+      <label>
+        Filter
+        <select id="filter">
+          <option value="all">all</option>
+          <option value="person">person</option>
+          <option value="bottle">bottle</option>
+          <option value="cup">cup</option>
+          <option value="cell phone">cell phone</option>
+          <option value="book">book</option>
+          <option value="chair">chair</option>
+        </select>
+      </label>
+      <p id="count">0</p>
+    </div>
+    <p id="status">Loading model…</p>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

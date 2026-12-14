@@ -1,0 +1,64 @@
+:root {
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  --bg: #101418;
+  --fg: #eef2f5;
+  --accent: #4cc9f0;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101418;
+  color: var(--fg);
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+main { width: min(720px, 100%); }
+h1 { margin: 0 0 0.35rem; font-size: 1.45rem; }
+.hint { margin: 0 0 1rem; opacity: 0.7; }
+
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #06080b;
+  border: 1px solid #2a333d;
+  overflow: hidden;
+}
+
+video, canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.85rem;
+  gap: 1rem;
+}
+
+label { display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; }
+select {
+  background: #1a2129;
+  color: inherit;
+  border: 1px solid #3a4654;
+  padding: 0.35rem 0.5rem;
+}
+
+#count {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+#status { margin-top: 0.5rem; opacity: 0.8; font-size: 0.9rem; }
